@@ -8,7 +8,6 @@ function App() {
   return (
     <Router>
       <Routes>
-        {/* MainLayout membungkus semua page: Navbar & Footer default selalu tampil */}
         <Route element={<MainLayout />}>
           <Route path="/" element={<LandingPage />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />

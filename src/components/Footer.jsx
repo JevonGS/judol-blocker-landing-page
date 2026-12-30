@@ -8,7 +8,6 @@ export default function Footer() {
     <footer className="bg-[#1A213B] text-slate-300 py-12 border-t border-white/10">
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
-          {/* Brand info */}
           <div className="md:col-span-2 space-y-4">
             <Link to="/" className="flex items-center gap-2.5 text-white font-extrabold text-xl">
               <img
@@ -24,7 +23,6 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Navigasi Cepat */}
           <div>
             <h4 className="text-sm font-semibold text-white tracking-wider uppercase mb-3">
               Navigasi
@@ -48,7 +46,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Legal */}
           <div>
             <h4 className="text-sm font-semibold text-white tracking-wider uppercase mb-3">
               Legal
