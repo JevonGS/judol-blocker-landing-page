@@ -25,21 +25,16 @@ export default function MainLayout() {
       return;
     }
 
-    // Reset scroll ke paling atas setiap berpindah halaman tanpa hash
+    // Reset scroll position when navigating to a new route without a hash
     window.scrollTo({ top: 0, behavior: "instant" });
   }, [pathname, hash]);
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-slate-800">
-      {/* Navbar default — selalu tampil dan tidak hilang saat pindah page */}
       <Navbar />
-
-      {/* Konten Halaman yang berganti-ganti */}
       <main className="flex-1">
         <Outlet />
       </main>
-
-      {/* Footer default — selalu ada di bawah */}
       <Footer />
     </div>
   );

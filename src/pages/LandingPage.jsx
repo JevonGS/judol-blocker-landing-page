@@ -14,7 +14,6 @@ export default function LandingPage() {
           strokeWidth="2"
           viewBox="0 0 24 24"
         >
-          {/* Toggle icon */}
           <rect x="2" y="6" width="20" height="12" rx="6" />
           <circle cx="8" cy="12" r="3" fill="currentColor" />
         </svg>
@@ -31,7 +30,6 @@ export default function LandingPage() {
           strokeWidth="2"
           viewBox="0 0 24 24"
         >
-          {/* Bell icon */}
           <path
             strokeLinecap="round"
             strokeLinejoin="round"
@@ -52,7 +50,6 @@ export default function LandingPage() {
           strokeWidth="2"
           viewBox="0 0 24 24"
         >
-          {/* Brain / AI icon */}
           <path
             strokeLinecap="round"
             strokeLinejoin="round"
@@ -73,7 +70,6 @@ export default function LandingPage() {
           strokeWidth="2"
           viewBox="0 0 24 24"
         >
-          {/* Flag icon */}
           <path
             strokeLinecap="round"
             strokeLinejoin="round"
@@ -89,7 +85,7 @@ export default function LandingPage() {
       number: "01",
       title: "Download Ekstensi",
       description:
-        "Tambahkan Judol Blocker ke browser Chrome kamu secara gratis, tanpa akun.",
+        "Tambahkan Judol Blocker ke browser kamu secara gratis, tanpa akun.",
     },
     {
       number: "02",
@@ -107,14 +103,10 @@ export default function LandingPage() {
 
   return (
     <div>
-      {/* 1. Hero Section */}
       <HeroSection />
 
-      {/* 2. Fitur Section */}
       <section id="fitur" className="py-14 sm:py-24 bg-[#fafbfc]">
         <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
-          
-          {/* Header Section */}
           <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
             <span className="text-[#f03d4e] font-extrabold text-xs tracking-widest uppercase block mb-2 sm:mb-3">
               FITUR
@@ -124,7 +116,6 @@ export default function LandingPage() {
             </h2>
           </div>
 
-          {/* Grid 4 Kartu Fitur */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             {features.map((feature, idx) => (
               <FeatureCard
@@ -135,15 +126,11 @@ export default function LandingPage() {
               />
             ))}
           </div>
-
         </div>
       </section>
 
-      {/* 3. Cara Kerja Section */}
       <section id="cara-kerja" className="py-16 sm:py-28 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
-          
-          {/* Header Section */}
           <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
             <span className="text-[#f03d4e] font-extrabold text-xs tracking-widest uppercase block mb-2 sm:mb-3">
               CARA KERJA
@@ -153,16 +140,13 @@ export default function LandingPage() {
             </h2>
           </div>
 
-          {/* 3 Langkah dengan Panah Pemisah */}
           <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-4 max-w-5xl mx-auto">
             {steps.map((step, idx) => (
               <div
                 key={step.number}
                 className="flex flex-col md:flex-row items-center flex-1 w-full"
               >
-                {/* Konten Langkah */}
                 <div className="flex flex-col items-center text-center flex-1 px-4">
-                  {/* Lingkaran Angka Merah */}
                   <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#f03d4e] text-white flex items-center justify-center font-bold text-base sm:text-lg mb-4 sm:mb-6 shadow-md shadow-[#f03d4e]/25">
                     {step.number}
                   </div>
@@ -176,7 +160,6 @@ export default function LandingPage() {
                   </p>
                 </div>
 
-                {/* Panah Chevron di antara langkah (hanya muncul di desktop) */}
                 {idx < steps.length - 1 && (
                   <div className="hidden md:flex text-[#f03d4e] text-xl font-bold px-2 -mt-14 select-none">
                     ›
@@ -185,7 +168,6 @@ export default function LandingPage() {
               </div>
             ))}
           </div>
-
         </div>
       </section>
     </div>

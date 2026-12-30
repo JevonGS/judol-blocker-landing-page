@@ -19,7 +19,6 @@ export default function PrivacyPolicy() {
       </div>
 
       <div className="space-y-8 text-slate-600 text-sm sm:text-base leading-relaxed">
-        {/* 1. Data yang Diproses */}
         <section className="space-y-5">
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
             1. Data yang Diproses oleh Ekstensi
@@ -124,7 +123,6 @@ export default function PrivacyPolicy() {
           </div>
         </section>
 
-        {/* 2. Data yang Tidak Kami Kumpulkan */}
         <section>
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">
             2. Data yang Tidak Kami Kumpulkan
@@ -151,7 +149,6 @@ export default function PrivacyPolicy() {
           </ul>
         </section>
 
-        {/* 3. Bagaimana Data Digunakan */}
         <section>
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">
             3. Bagaimana Data Digunakan
@@ -170,7 +167,6 @@ export default function PrivacyPolicy() {
           </ul>
         </section>
 
-        {/* 4. Pembagian Data */}
         <section>
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">
             4. Pembagian Data dan Pengungkapan kepada Pihak Ketiga
@@ -183,7 +179,6 @@ export default function PrivacyPolicy() {
           </p>
         </section>
 
-        {/* 5. Keamanan */}
         <section>
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">
             5. Keamanan
@@ -197,7 +192,6 @@ export default function PrivacyPolicy() {
           </p>
         </section>
 
-        {/* 6. Perubahan Kebijakan */}
         <section>
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">
             6. Perubahan pada Kebijakan Privasi Ini
@@ -209,7 +203,6 @@ export default function PrivacyPolicy() {
           </p>
         </section>
 
-        {/* 7. Kontak */}
         <section>
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">
             7. Kontak
